@@ -1,0 +1,21 @@
+{
+  "name": "a2a-server",
+  "version": "1.0.0",
+  "description": "Agent-to-Agent (A2A) protocol server and example agents",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "agent:weather": "node src/agents/weatherAgent.js",
+    "agent:calculator": "node src/agents/calculatorAgent.js",
+    "client:demo": "node src/client/demo.js",
+    "demo": "./start.sh"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2",
+    "uuid": "^10.0.0",
+    "dotenv": "^16.4.5"
+  }
+}
